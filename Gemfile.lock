@@ -198,7 +198,7 @@ GEM
     fugit (1.14.0)
       et-orbi (~> 1.4)
       raabro (~> 1.4)
-    globalid (1.4.0)
+    globalid (1.5.0)
       activesupport (>= 6.1)
     groupdate (6.8.0)
       activesupport (>= 7.2)

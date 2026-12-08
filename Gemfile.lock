@@ -214,7 +214,7 @@ GEM
       railties (>= 5.1)
     hashie (6.0.0)
       logger
-    honeybadger (6.10.2)
+    honeybadger (6.10.3)
       logger
       ostruct
     i18n (1.15.2)

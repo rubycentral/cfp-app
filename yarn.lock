@@ -277,16 +277,16 @@ cliui@^9.0.1:
     wrap-ansi "^9.0.0"
 
 datatables.net-bs5@^3:
-  version "3.1.7"
-  resolved "https://registry.yarnpkg.com/datatables.net-bs5/-/datatables.net-bs5-3.1.7.tgz#fb70a8d9dbf0d866131493adec33a36cee54dc6e"
-  integrity sha512-erOZIgrKTYPiln7IWxIvU9YNOoXPe/X+v2T4hA488NHyqi++PW1O6vVej7pJ/C/yUb5yGqrSBtuCMuOayJ6z1g==
+  version "3.1.8"
+  resolved "https://registry.yarnpkg.com/datatables.net-bs5/-/datatables.net-bs5-3.1.8.tgz#a109319d6a830a2af9f6e547a2acfc11a3d015ec"
+  integrity sha512-vLpD+1FP1nPFo+G+kEtRQsCv03LnqbUmz7Fu3DbQFjkLeBa7fhN3H1wh7OkoP3ms0RFVlD4L6mV21JTKLqiExg==
   dependencies:
-    datatables.net "3.1.7"
+    datatables.net "3.1.8"
 
-datatables.net@3.1.7:
-  version "3.1.7"
-  resolved "https://registry.yarnpkg.com/datatables.net/-/datatables.net-3.1.7.tgz#32c3812db23585569ba0b834ae11aab60dd1cae6"
-  integrity sha512-skyZ6PA2mODj2TQSJvIf1ctZTRc0kXBzxwoi8UuZ5U8AziZOUhi4Zpczn1YqU8Fiw6pb5EFlqJBUe5IHXtVRpA==
+datatables.net@3.1.8:
+  version "3.1.8"
+  resolved "https://registry.yarnpkg.com/datatables.net/-/datatables.net-3.1.8.tgz#a629caace4274703e79d3ed5c9e60c370b7afeed"
+  integrity sha512-Om8spX39z/egllPF8LMT1nk16b5hKvh+ET3XpBZkKzqlkx9wSh1/wI5qyLR+FlOpAZEBewtBLWbWFKY0k4B+5g==
 
 date-fns@>=2:
   version "4.4.0"

@@ -405,9 +405,9 @@ nanoid@^3.3.20:
   integrity sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==
 
 node-releases@^2.0.64:
-  version "2.0.68"
-  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.68.tgz#ca1c9b1ed312c877108696da250ae3c74441c711"
-  integrity sha512-lZJDB8ekFEoJtlzAyNZnUXcMYT+bXeLvC4IwVJf4J1rCUfDlMPphEVPzj9b7ysEJqIglwP5qS92CXFqDCg5VxA==
+  version "2.0.69"
+  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.69.tgz#f20925a596924ad77b783792f53b02314e65b81a"
+  integrity sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==
 
 path-parse@^1.0.7:
   version "1.0.7"

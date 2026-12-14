@@ -411,8 +411,8 @@ GEM
       tsort
     redcarpet (3.6.1)
     regexp_parser (2.13.4)
-    reline (0.7.0)
-      io-console (~> 0.5)
+    reline (0.8.0)
+      io-console (~> 0.9)
     request_store (1.7.0)
       rack (>= 1.4)
     rexml (3.4.7)

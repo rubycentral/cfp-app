@@ -32,7 +32,7 @@ gem 'stateful_enum'
 
 gem 'actionview-encoded_mail_to'
 gem 'active_model_serializers', '~> 0.10.16'
-gem 'bootsnap', '~> 1.26', require: false
+gem 'bootsnap', '~> 1.27', require: false
 # The beta website feature. Its gems (aws-sdk-s3, fastly, image_processing) are
 # resolved into Gemfile.lock either way but only installed, and put on the load
 # path, when ENABLE_WEBSITE is set in the environment at `bundle install` and

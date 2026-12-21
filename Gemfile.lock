@@ -235,7 +235,7 @@ GEM
       railties (>= 6.0.0)
     json (3.3.1)
     jsonapi-renderer (0.2.2)
-    jwt (3.4.0)
+    jwt (3.5.0)
       base64
     launchy (3.1.1)
       addressable (~> 2.8)
@@ -328,8 +328,8 @@ GEM
       oauth
       omniauth (~> 2.3, >= 2.3.1)
       rack (>= 1.6.2, < 4)
-    omniauth-oauth2 (1.10.1)
-      oauth2 (>= 2.0.2, < 3)
+    omniauth-oauth2 (1.10.2)
+      oauth2 (>= 2.0.26, < 3)
       omniauth (~> 2.3, >= 2.3.1)
     omniauth-rails_csrf_protection (2.0.1)
       actionpack (>= 4.2)

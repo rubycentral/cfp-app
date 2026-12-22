@@ -339,7 +339,7 @@ GEM
       omniauth-oauth (~> 1.2)
       rack
     ostruct (0.6.3)
-    paper_trail (17.0.0)
+    paper_trail (17.0.1)
       activerecord (>= 7.1)
       request_store (~> 1.4)
     pg (1.7.1)

@@ -16,6 +16,34 @@ RSpec.describe 'Proposals', type: :request do
     end
   end
 
+  # Program team see speaker names linked to the staff speaker page on the review pages, but the
+  # proposal preview is the speaker's own view: an unsaved speaker has no page to link to.
+  context 'as a program team member submitting their own proposal' do
+    let(:user) { create(:organizer, event: event) }
+
+    it 'shows the new proposal form with the preview naming the speaker' do
+      get new_event_proposal_path(event)
+      expect(response).to have_http_status(:ok)
+      expect(response.body).to include(user.name)
+      expect(response.body).not_to include('/staff/program/speakers')
+    end
+
+    it 'previews the proposal naming the speaker' do
+      post preview_event_proposals_path(event), params: {proposal: {abstract: 'About things'}}
+      expect(response).to have_http_status(:ok)
+      expect(response.body).to include(user.name)
+      expect(response.body).not_to include('/staff/program/speakers')
+    end
+
+    it 'does not link the speakers to staff pages when editing' do
+      proposal = create(:proposal_with_track, event: event)
+      create(:speaker, proposal: proposal, user: user)
+      get edit_event_proposal_path(event, proposal)
+      expect(response).to have_http_status(:ok)
+      expect(response.body).not_to include('/staff/program/speakers')
+    end
+  end
+
   describe 'POST create' do
     it 'ignores demographic answers when the event does not ask for them' do
       create(:session_format)

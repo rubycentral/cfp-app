@@ -96,6 +96,12 @@ class ProposalDecorator < Draper::Decorator
     end
   end
 
+  # What the proposal preview shows its own speakers: the label reviewers will see, without the
+  # staff-only links program team get on the review pages (an unsaved speaker has no page to link to)
+  def preview_speaker_names
+    object.event.blind_review? ? 'Blind' : speaker_names
+  end
+
   def speaker_emails
     object.speakers.map(&:email).join(', ')
   end

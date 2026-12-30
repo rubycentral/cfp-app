@@ -161,9 +161,9 @@
   integrity sha512-GZ7cijxEZ6Ig71u7rD6LHaRv/wcE/hNsc+nEfiWOkLNqUgLOwo5MNGWOy5ZV9ZUDSiQx1no7YxjTNnT4O6//cQ==
 
 "@kurkle/color@^0.6.6":
-  version "0.6.6"
-  resolved "https://registry.yarnpkg.com/@kurkle/color/-/color-0.6.6.tgz#34e3a0871371987dc00196e8fe883b0e37681faa"
-  integrity sha512-Bd1NjGyoe27ExXRIBu13YymFP6k/wFxpUkX97Z3RlofLFV43nECB2G8vETZzcZzz2Ct2oRzwYElX65lxyi5UNg==
+  version "0.6.7"
+  resolved "https://registry.yarnpkg.com/@kurkle/color/-/color-0.6.7.tgz#0b37fd786481b2a1ab06b8ee1c80f83f2ffa4e04"
+  integrity sha512-haXpREVo4Yu/30qaeJrB955ArXRQWMtI+mtcGfxOwsq2awXMM5kaYzatnsfbVYKhMOucQ9zzMhNCEQn6jGE7LQ==
 
 "@orchidjs/sifter@^1.1.0":
   version "1.2.0"

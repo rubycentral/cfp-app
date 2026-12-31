@@ -116,8 +116,8 @@ GEM
       jmespath (~> 1, >= 1.6.1)
       logger
       rexml (~> 3.4, >= 3.4.2)
-    aws-sdk-kms (1.149.0)
-      aws-sdk-core (~> 3, >= 3.278.0)
+    aws-sdk-kms (1.150.0)
+      aws-sdk-core (~> 3, >= 3.279.0)
       aws-sigv4 (~> 1.5)
     aws-sdk-s3 (1.250.0)
       aws-sdk-core (~> 3, >= 3.278.0)
